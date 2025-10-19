@@ -1,0 +1,6 @@
+@retry_HostAddress = http://localhost:5041
+
+GET {{retry_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
