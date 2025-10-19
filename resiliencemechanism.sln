@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.8.34408.163
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "retry", "..\retry\retry.csproj", "{54C0C267-CA95-4515-BB01-1743BD9081AE}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "fallbackwithretry", "fallbackwithretry\fallbackwithretry.csproj", "{B0DD33BB-9E0D-4BA6-9AE3-36DFC107C4E0}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "testRetry", "..\testRetry\testRetry.csproj", "{F550FD5D-3B75-4C08-BABB-3BE35D8ABE75}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "retry", "retry\retry.csproj", "{2A27FE80-2C2E-4C9D-9455-0B8D0ABAE7D1}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fallbackwithretry", "..\fallbackwithretry\fallbackwithretry.csproj", "{68FB2062-F995-48E2-AAEF-AC5FD0ED6154}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "testRetry", "testRetry\testRetry.csproj", "{76F7D3C6-2D82-4866-838E-B3EBE2257B38}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,18 +15,18 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{54C0C267-CA95-4515-BB01-1743BD9081AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{54C0C267-CA95-4515-BB01-1743BD9081AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{54C0C267-CA95-4515-BB01-1743BD9081AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{54C0C267-CA95-4515-BB01-1743BD9081AE}.Release|Any CPU.Build.0 = Release|Any CPU
-		{F550FD5D-3B75-4C08-BABB-3BE35D8ABE75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{F550FD5D-3B75-4C08-BABB-3BE35D8ABE75}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{F550FD5D-3B75-4C08-BABB-3BE35D8ABE75}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{F550FD5D-3B75-4C08-BABB-3BE35D8ABE75}.Release|Any CPU.Build.0 = Release|Any CPU
-		{68FB2062-F995-48E2-AAEF-AC5FD0ED6154}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{68FB2062-F995-48E2-AAEF-AC5FD0ED6154}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{68FB2062-F995-48E2-AAEF-AC5FD0ED6154}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{68FB2062-F995-48E2-AAEF-AC5FD0ED6154}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0DD33BB-9E0D-4BA6-9AE3-36DFC107C4E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0DD33BB-9E0D-4BA6-9AE3-36DFC107C4E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0DD33BB-9E0D-4BA6-9AE3-36DFC107C4E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0DD33BB-9E0D-4BA6-9AE3-36DFC107C4E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A27FE80-2C2E-4C9D-9455-0B8D0ABAE7D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A27FE80-2C2E-4C9D-9455-0B8D0ABAE7D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A27FE80-2C2E-4C9D-9455-0B8D0ABAE7D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A27FE80-2C2E-4C9D-9455-0B8D0ABAE7D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76F7D3C6-2D82-4866-838E-B3EBE2257B38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76F7D3C6-2D82-4866-838E-B3EBE2257B38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76F7D3C6-2D82-4866-838E-B3EBE2257B38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76F7D3C6-2D82-4866-838E-B3EBE2257B38}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
